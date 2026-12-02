@@ -7,7 +7,9 @@ tech: -81",,,,,
 ",,2026-11-27,"general: +128
 tech: -3
 ",,,,,
-,2026-11-11,#absent: Jour ferier,,,,,,,,
+,2026-11-11,#absent: Jour ferier,,2026-12-02,"general: -102 
+tech: -3
+",,,,,
 ,2026-11-12,"#SCOLive: deploy in prod
 ",,,,,,,,
 ,2026-11-13,"#absent: 50% RTT
@@ -29,6 +31,9 @@ tech: -3
 ,2026-11-27,"#Biomass: tested and deployed the file manager;
 checked the amtomo service
 #another: aligned days spent on Biomass
-","=range(B2,B16).length",,,,,,,
-4,2026-11-30,,,,,,,,,
-,2026-12-01,,,,,,,,,
+","=range(B2,B19).length",,,,,,,
+4,2026-11-30,"#biomass worked on the /admin/datastorage, to make it work on dev and prod; stil does not work in prod
+",,,,,,,,
+,2026-12-01,"#Biomass set up site availability monitoring; Carried  out the Vassili's matomo requests
+",,,,,,,,
+,2026-12-02,,,,,,,,,
