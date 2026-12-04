@@ -11,7 +11,8 @@ tech: -3
 tech: -3
 ",,,,,
 ,2026-11-12,"#SCOLive: deploy in prod
-",,,,,,,,
+",,2026-12-04,"general: 28
+tech: 25",,,,,
 ,2026-11-13,"#absent: 50% RTT
 #nothing: lack of tasks",,,,,,,,
 2,2026-11-16,"#Biomass: working on docs site; investigating the archive downloading issue
@@ -36,6 +37,10 @@ checked the amtomo service
 ",=E17+E18,1,,,,,,
 ,2026-12-01,"#Biomass set up site availability monitoring; Carried  out the Vassili's matomo requests
 ",,1,,,,,,
-,2026-12-02,,,1,,,,,,
-,,,,,,,,,,
-,,,,,,,,,,
+,2026-12-02,#Biomass,,1,,,,,,
+,2026-12-03,"#BIOMASS minor improvements notify about changes, reported the file manager in admin panel
+",,,,,,,,
+,2026-12-04,"#Biomass: check alertmanagermanager in admin panel #notasks: report Vassili that I have complted all the tasks
+",,,,,,,,
+5,2026-12-07,,,,,,,,,
+,2026-12-08,,,,,,,,,
