@@ -14,7 +14,9 @@ tech: -3
 ",,2026-12-04,"general: 28
 tech: 25",,,,,
 ,2026-11-13,"#absent: 50% RTT
-#nothing: lack of tasks",,,,,,,,
+#nothing: lack of tasks",,2026-12-07,"general: 129 
+tech: 25
+",,,,,
 2,2026-11-16,"#Biomass: working on docs site; investigating the archive downloading issue
 
 ",,,,,,,,
@@ -42,5 +44,5 @@ checked the amtomo service
 ",,,,,,,,
 ,2026-12-04,"#Biomass: check alertmanagermanager in admin panel #notasks: report Vassili that I have complted all the tasks
 ",,,,,,,,
-5,2026-12-07,,,,,,,,,
+5,2026-12-07,#nothing,,,,,,,,
 ,2026-12-08,,,,,,,,,
