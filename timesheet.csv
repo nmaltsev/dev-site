@@ -1,27 +1,24 @@
 week,Day,Activities,Total days,Date,debs: general,debs:tech,,,,
 1,2026-11-09,"#SCOLive: debug the application, clarify the requirements
 #Another: clarify the Biomass working hours
-",,2026-11-24,"general: +111
-tech: -81",,,,,
+",,2026-11-24,"111
+",-81,,,,
 ,2026-11-10,"#SCOLive: release v1.7.2
-",,2026-11-27,"general: +128
-tech: -3
-",,,,,
-,2026-11-11,#absent: Jour ferier,,2026-12-02,"general: -102 
-tech: -3
-",,,,,
+",,2026-11-27,"128
+",-3,,,,
+,2026-11-11,#absent: Jour ferier,,2026-12-02,"-102 
+
+",-3,,,,
 ,2026-11-12,"#SCOLive: deploy in prod
-",,2026-12-04,"general: 28
-tech: 25",,,,,
+",,2026-12-04,28,25,,,,
 ,2026-11-13,"#absent: 50% RTT
-#nothing: lack of tasks",,2026-12-07,"general: 129 
-tech: 25
-",,,,,
+#nothing: lack of tasks",,2026-12-07,"129
+",25,,,,
 2,2026-11-16,"#Biomass: working on docs site; investigating the archive downloading issue
 
 ",,2026-12-08,102,6,,,,
 ,2026-11-17,#Biomass: investigating the archive downloading issue,,2026-12-09,52,6,,,,
-,2026-11-18,#Biomass: test streaming files from persistent volumes,,,,,,,,
+,2026-11-18,#Biomass: test streaming files from persistent volumes,,2026-12-14,181,6,,,,
 ,2026-11-20,#Biomass:  test streaming files from persistent volumes,,,,,,,,
 ,2026-11-20,#Biomass: Deployed the Biomas site. Investigate the concurent issues while downloading archives from the site,,,,,,,,
 3,2026-11-23,"#SCOLive: debug the iphone apps; 
@@ -50,5 +47,6 @@ checked the amtomo service
 #Gbov: got a new task from Vassili",,,,,,,,
 ,2026-12-09,"
 #Gbov: worked on outline ",,,,,,,,
-,2026-12-10,,,,,,,,,
-,2026-12-11,,,,,,,,,
+,2026-12-10,#VulnerabilityScanPipeline: technical architecture,,,,,,,,
+,2026-12-11,#VulnerabilityScanPipeline: technical architecture,,,,,,,,
+6,2026-12-14,#VulnerabilityScanPipeline: technical architecture,,,,,,,,
